@@ -195,7 +195,6 @@ Product variants <em title="MAY in RFC 2119 context" class="rfc2119">MAY</em> ha
 The information unit has relations to the generic type of a product with a product type and to physical object instances of the product with serial numbers.
 
 <pre>
-&lt;?xml version="1.0" encoding="UTF-8"?>
 &lt;rdf:RDF
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
     xmlns:iirds="http://iirds.tekom.de/iirds#"
