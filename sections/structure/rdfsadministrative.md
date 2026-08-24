@@ -158,7 +158,7 @@ An `iirds:ContentLifecyleStatus` <em title="MUST in RFC 2119 context" class="rfc
 
 An `iirds:ContentLifecyleStatus` <em title="MAY in RFC 2119 context" class="rfc2119">MAY</em> also be related to an `iirds:Party` with a specific `iirds:PartyRole`. The `iirds:Party` indicates the performer of the status transition.
 
-<aside class="example" title="Content lifecylce status with party information">
+<aside class="example" title="Content lifecycle status with party information">
 <pre>
 &lt;rdf:RDF
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
