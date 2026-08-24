@@ -24,7 +24,7 @@ In the `metadata.rdf` file of the nested child iiRDS package:
 
 <pre>
     &lt;!-- The nested package --&gt;
-    &lt;iirds:Package rdf:about=" http://myCompany.com/iiRDS-nested"&gt;
+    &lt;iirds:Package rdf:about="http://myCompany.com/iiRDS-nested"&gt;
         &lt;iirds:iiRDSVersion>1.3&lt;/iirds:iiRDSVersion&gt;
         &lt;iirds:formatRestriction>A&lt;/iirds:formatRestriction&gt;
     &lt;/iirds:Package&gt;
