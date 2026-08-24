@@ -138,9 +138,7 @@ An `iirds:ContentLifecyleStatus` <em title="MUST in RFC 2119 context" class="rfc
     &lt;iirds:has-content-lifecycle-status&gt;
       &lt;iirds:ContentLifeCycleStatus&gt;
         &lt;iirds:dateOfStatus&gt;2018-04-10T15:28:09+01:00&lt;/iirds:dateOfStatus&gt;
-        &lt;iirds:statusComment&gt;
-            Updated information on the mounting process.
-        &lt;/iirds:statusComment&gt;
+        &lt;iirds:statusComment&gt;Updated information on the mounting process.&lt;/iirds:statusComment&gt;
         &lt;iirds:has-content-lifecycle-status-value 
              rdf:resource="http://iirds.tekom.de/iirds#Approved"/&gt;        
       &lt;/iirds:ContentLifeCycleStatus&gt;
@@ -173,9 +171,7 @@ An `iirds:ContentLifecyleStatus` <em title="MAY in RFC 2119 context" class="rfc2
         &lt;iirds:has-content-lifecycle-status-value 
             rdf:resource="http://iirds.tekom.de/iirds#Approved"/&gt; 
         &lt;iirds:dateOfStatus&gt;2018-04-10T15:28:09+01:00&lt;/iirds:dateOfStatus&gt;
-        &lt;iirds:statusComment&gt;
-            Updated information on the mounting process.
-        &lt;/iirds:statusComment&gt; 
+        &lt;iirds:statusComment&gt;Updated information on the mounting process.&lt;/iirds:statusComment&gt; 
         &lt;iirds:relates-to-party&gt;
           &lt;iirds:Party rdf:about="http://myCompany.com/authors/jdo001"&gt;
             &lt;iirds:has-party-role rdf:resource="http://iirds.tekom.de/iirds#PerformedBy"/&gt;
