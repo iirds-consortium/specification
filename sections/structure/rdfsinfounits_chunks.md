@@ -31,7 +31,7 @@ The subclasses `iirds:Document`, `iirds:Topic`, and `iirds:Fragment` represent m
 In this example, fragments point to error code entries that are listed within a troubleshooting topic. 
 
 <pre>
-&lt;iirds:Topic rdf:about="http://metadata.example.com/iirds/fragments/E01/languages/en/versions/1"&gt;
+&lt;iirds:Topic rdf:about="http://metadata.example.com/iirds/topics/E01/languages/en/versions/1"&gt;
 	&lt;iirds:title&gt;List of event codes&lt;/iirds:title&gt;
 	&lt;iirds:has-rendition&gt;
 		&lt;iirds:Rendition&gt;
