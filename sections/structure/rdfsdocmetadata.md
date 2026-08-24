@@ -58,7 +58,7 @@ For a fan being the product, the class membership of the instances `Cooling` and
 
 &lt;iirds:ProductProperty rdf:about="http://myCompany.com/iiRDS/myProject/Adjustable"/>    
 
-&lt;iirds:Topic rdf:about="http://myCompany.com/iiRDS/myProject/myPackage/topic_567"/>
+&lt;iirds:Topic rdf:about="http://myCompany.com/iiRDS/myProject/myPackage/topic_567">
     &lt;iirds:title>Adjusting the temperature</iirds:title>
     &lt;iirds:relates-to-product-feature rdf:resource="http://myCompany.com/iiRDS/myProject/Cooling"/>
     &lt;iirds:relates-to-product-feature rdf:resource="http://myCompany.com/iiRDS/myProject/Adjustable"/>
